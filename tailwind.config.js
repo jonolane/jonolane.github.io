@@ -33,7 +33,7 @@ module.exports = {
     require('tailwind-typewriter')({
       wordsets: {
         devTitle: {
-          words: ['Web Developer', 'Software Engineer', 'Product Designer', 'QA Analyst', 'Problem Solver'],
+          words: ['Full-Stack Engineer', 'Problem Solver', 'Interface Designer', 'Product Builder', 'Cloud Developer', 'API Wrangler'],
           delay: 1,
           writeSpeed: .3,
         }

@@ -56,7 +56,7 @@ const IndexPage: React.FC<PageProps> = () => {
               <span className="chrome:sm:inline firefox:sm:inline hidden">:// </span><span className="type-devTitle tracking-wide"></span>
             </div>
             <p className="xs:text-base xs:leading-relaxed xxs:text-sm xxs:leading-relaxed text-xs leading-relaxed sm:hidden mt-4 mx-6 xs:mb-20 mb-16 tracking-wide max-w-md">
-              I'm Jono Lane, a full-stack developer based in Nashville. I enjoy creating impactful products that adapt to the ever-changing landscape of technology.
+              I'm Jono Lane, a full-stack developer based in Marietta, GA. I like solving real problems and building things people genuinely enjoy using.
             </p>
             <h2 className={`sm:hidden border-t ${isDarkMode ? 'border-white' : 'border-black'} border-solid mx-7 uppercase pt-2 tracking-wide`}>
               Latest work
@@ -106,14 +106,14 @@ export const Head: React.FC<HeadProps> = () => {
       {/* preview1.gif for linkedin */}
       <meta name="image" property="og:image" content="https://jonolane.io/preview2.jpg" />
       <meta name="title" property="og:title" content="Jono Lane" />
-      <meta name="description" property="og:description" content="I'm Jono Lane, a full-stack developer based in Nashville. I enjoy creating impactful products that adapt to the ever-changing landscape of technology." />
+      <meta name="description" property="og:description" content="I'm Jono Lane, a full-stack developer based in Marietta, GA. I like solving real problems and building things people genuinely enjoy using." />
       {/* <meta name="url" property="og:url" content="https://jonolane.io" /> */}
 
       {/* twitter SEO cards */}
       <meta name="twitter:card" property="twitter:card" content="summary_large_image" />
       <meta name="twitter:image" content="https://jonolane.io/preview2.jpg" />
       <meta name="twitter:title" property="twitter:title" content="Jono Lane" />
-      <meta name="twitter:description" property="twitter:description" content="I'm Jono Lane, a full-stack developer based in Nashville. I enjoy creating impactful products that adapt to the ever-changing landscape of technology." />
+      <meta name="twitter:description" property="twitter:description" content="I'm Jono Lane, a full-stack developer based in Marietta, GA. I like solving real problems and building things people genuinely enjoy using." />
 
       <title>Jono Lane</title>
       <link rel="preconnect" href="https://fonts.googleapis.com" />
